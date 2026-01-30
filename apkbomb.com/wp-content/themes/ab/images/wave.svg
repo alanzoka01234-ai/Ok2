@@ -1,0 +1,10 @@
+<svg width="1440" height="240" viewBox="0 0 1440 240" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00c9ff"/>
+      <stop offset="100%" stop-color="#92fe9d"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 120L60 126C120 132 240 144 360 150C480 156 600 156 720 138C840 120 960 84 1080 78C1200 72 1320 96 1380 108L1440 120V240H1380C1320 240 1200 240 1080 240C960 240 840 240 720 240C600 240 480 240 360 240C240 240 120 240 60 240H0Z" fill="url(#waveGradient)"/>
+</svg>
+
